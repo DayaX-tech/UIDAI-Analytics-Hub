@@ -96,6 +96,8 @@ This project was developed as a team submission for the UIDAI National Hackathon
 
 DAYA – Backend architecture, data engineering, ML analytics
 
+Sravanthi - Frontend and UI/UX Development.
+
 Team Members – Frontend development, integration, visualization
 
 Team members may fork this repository to showcase individual contributions.
